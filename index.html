@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/_css/main.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Formulário SUPERAÇAIAJIN</h1>
+
+    <section class="conteúdo-principal">
+        <fieldset class="dados-pessaois">
+            <legend>Dados Pessoais</legend>
+            <label for="name">Nome:
+                <input type="text" required>
+            </label>
+            <br><br>
+            <label for="age">Idade
+                <input type="number" required>
+            </label>
+            <br><br>
+            <label for="tel">Telefone
+                <input type="tel" required>
+            </label>
+            <br><br>
+            <label for="address">Endereço
+                <input type="text" required>
+            </label>
+            <br><br>
+            <label for="planets">Planeta de Origem:
+                <select class="nome-planetas" required>
+                    <option value="planet">Planeta Vegeta</option>
+                    <option value="planet">Namekusei</option>
+                    <option value="planet">Planeta Sagrado</option>
+                    <option value="planet">Terra</option>
+                </select>
+            </label>
+        </fieldset>
+        <br><br>
+        <fieldset class="extra-data">
+            <legend>Dados Extras</legend>
+            <label for="">Raça do Universo 7 preferida:
+                <select class="raca-universo" required>
+                    <option value="raca">Saiyajins</option>
+                    <option value="raca">Namekuseijins</option>
+                    <option value="raca">Terráqueo</option>
+                    <option value="raca">Tuffles</option>
+                    <option value="raca">Outros</option>
+                </select>
+            </label>
+            <br><br>
+            <label for="">Trabalho:
+                <input type="radio" name="trabalho" value="autonomo">Autonomo
+                <input type="radio" name="trabalho" value="empregado">Empregado CLT
+                <input type="radio" name="trabalho" value="empresario">Empresario
+                <input type="radio" name="trabalho" value="goku">Tipo Goku
+            </label>
+        </fieldset>
+        <br><br>
+        <fieldset class="sabor-acai">
+            <legend>Seu açaí é perfeito de que jeito?</legend>
+
+            <label for="">
+                <input type="checkbox" name="sabor1" value="puro">Puro
+                <input type="checkbox" name="sabor2" value="banana">Com banana
+                <input type="checkbox" name="sabor3" value="morango">Com moranago
+                <input type="checkbox" name="sabor4" value="granola">Com granola
+                <input type="checkbox" name="sabor5" value="terra">Tem gosto de terra
+            </label>
+        </fieldset>
+        <br><br>
+        <fieldset class="tamanho-acai">
+            <legend>Qual tamanho preferido?</legend>
+            <input type="radio" name="tamanho" value="500">500ml
+            <input type="radio" name="tamanho" value="empregado">300ml
+            <input type="radio" name="tamanho" value="empresario">100ml
+            <input type="radio" name="tamanho" value="goku">Qual parte do gosto de terra voce nao entendeu?
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <label for="">Observações:
+                <br><br>
+                <textarea>
+                    Escreva suas observações... Eu gosto de açaí...
+                </textarea>
+            </label>
+        </fieldset>
+
+        <input type="submit" value="ENVIAR">
+        <input type="submit" value="LIMPAR">
+    </section>
+</body>
+
+</html>
